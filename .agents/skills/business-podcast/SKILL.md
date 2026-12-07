@@ -7,6 +7,8 @@ description: Üzleti podcastokból és interjúkból 30 másodperces Shorts, Ree
 
 A projekt célja üzleti interjúk önmagukban érthető, figyelemfelkeltő részleteinek feldolgozása. Alapértelmezés: 30 mp, 9:16, 1080×1920, angol eredeti hang és angol felirat. A felhasználóval magyarul kommunikálj; a kért nyelv és formátum felülírja az alapértékeket.
 
+Alapértelmezett vizuális stílus: a forrásvideóból képzett, teljes vásznat kitöltő elmosott háttér; középen éles, eredeti képarányú podcastvideó; alatta nagy, vastag fehér felirat fekete kontúrral és sárga szókiemeléssel. Vágás, feliratozás, fordított export és vizuális ellenőrzés előtt olvasd el a [references/visual-style.md](references/visual-style.md) specifikációt. Ez a projekt alapstílusa a korábbi arc + kiegészítő kép elrendezés helyett.
+
 A munkamódok részletei: [references/workflows.md](references/workflows.md). Csak a feladathoz szükséges részeket olvasd. Kutatásnál a [references/people.md](references/people.md) adja a kiinduló személyeket és témákat.
 
 ## Munkamódok
@@ -19,7 +21,7 @@ A munkamódok részletei: [references/workflows.md](references/workflows.md). Cs
 | stream-finder | Aktuális üzleti élő adások keresése nézőszám szerint |
 | moment-finder | Hosszú interjúból önálló, 30 mp-es részletek kiválasztása |
 | live-mode | Élő adás időben korlátozott rögzítése és klipjelöltek képzése |
-| podcast-reaction | Beszélő + releváns kiegészítő kép vagy két beszélő elrendezése |
+| podcast-reaction | Középre helyezett éles podcastvideó, blur háttér és alsó kiemelt felirat |
 | clip-cutter | Álló videó vágása, feliratozása és hangrendezése |
 | hook-writer | Három rövid, forráshű nyitófelirat |
 | rule-check | Technikai, kampány- és tartalmi ellenőrzés |

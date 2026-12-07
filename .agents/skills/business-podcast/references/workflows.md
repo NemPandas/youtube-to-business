@@ -34,13 +34,13 @@ Jelölj 20 mp-et a kiugrás előtt és 10 mp-et utána; az átfedő jelölteket 
 
 ## podcast-reaction
 
-A játékos arc + gameplay megfelelője: domináns beszélőarc, alatta jogszerűen használható releváns grafikon/kiegészítő felvétel, vagy két résztvevő. Ne adj hozzá kitalált reakciót vagy félrevezető, másik időből vett válaszarcot. Ha nincs hasznos kiegészítő kép, inkább tiszta beszélőközeli kivágást készíts. A cím rövid legyen, az arcot és a feliratot ne takarja. A kivágást mintaképkockákon ellenőrizd; több beszélőnél vágásonként állítsd a képet.
+Használd a [visual-style.md](visual-style.md) alapstílusát: az eredeti podcastkép maradjon élesen, eredeti képaránnyal a vászon közepén, mögötte ugyanannak a pillanatnak nagyított, elmosott változata, alatta kiemelt felirat. Két beszélőt tartalmazó eredeti képet őrizz meg; ne válts automatikusan arc + B-roll vagy osztott képernyős kompozícióra. Eltérő elrendezést a felhasználó külön kérése indokolhat. Ne adj hozzá kitalált reakciót vagy félrevezető, másik időből vett válaszarcot.
 
 ## clip-cutter
 
 Ellenőrizd a bemenetet ffprobe-bal vagy a szerkesztő médiaadataival. A megadott időkódból vágj, pontos vágásnál újrakódolással; kulcsképkockához kötött másolás ne okozzon pontatlan kezdést. Kimenet: MP4, H.264, yuv420p, AAC, 1080×1920, 30 fps, cél 30,0 mp. Eltérő kampányspecifikáció elsőbbséget élvez.
 
-Készíts ellenőrzött, időzített SRT-t és beégetett feliratot. Egyszerre legfeljebb két rövid sor, jól olvasható kontraszt, felületi elemeknek elegendő oldalsó és alsó margó; végső elhelyezést célplatform-előnézettel ellenőrizd. Ne találj ki érthetetlen szavakat; neveket, pénzösszegeket és tagadásokat ellenőrizd a hanggal.
+Komponáld a videót a [visual-style.md](visual-style.md) szerint. Készíts ellenőrzött, időzített SRT-t és a színezést, kontúrt és pozíciót megőrző ASS-feliratot vagy egyenértékű szerkesztői feliratsávot. A beégetett felirat a középső kép alatti elmosott területre kerüljön. Egyszerre 2–5 szó, legfeljebb két rövid sor; a lényegi szó sárga, a többi fehér, vastag fekete kontúrral. Végső elhelyezést célplatform-előnézettel ellenőrizd. Ne találj ki érthetetlen szavakat; neveket, pénzösszegeket és tagadásokat ellenőrizd a hanggal.
 
 Hangcél alapesetben −14 LUFS integrált és legfeljebb −1 dBTP, lehetőleg kétmenetes méréssel/normalizálással. Kerüld a beszédet elfedő zenét. Nézd meg az elejét, végét, képkivágást, felirat-időzítést és hallgasd végig a rövid exportot. Add át az MP4-et, SRT-t és forrásmetaadatot. Sikertelen vagy csak tervezett exportot ne nevezz kész videónak.
 
@@ -50,7 +50,7 @@ Adj három, alapból 4–9 szavas nyitófeliratot: konkrét tanulság, kíváncs
 
 ## rule-check
 
-Adj PASS / FAIL / UNKNOWN státuszt követelményenként, tényleges bizonyítékkal. Vizsgáld a hosszúságot, felbontást, képarányt, kodeket, fps-t, hangot, feliratot, képkivágást és kampányelőírásokat. A pontos 30 mp alapértelmezett technikai toleranciája egy kimeneti képkocka; kampánytolerancia ezt felülírhatja.
+Adj PASS / FAIL / UNKNOWN státuszt követelményenként, tényleges bizonyítékkal. Vizsgáld a hosszúságot, felbontást, képarányt, kodeket, fps-t, hangot, feliratot, képkivágást és kampányelőírásokat. Ellenőrizd a [visual-style.md](visual-style.md) stílusát is: teljes blur háttér, középső éles és torzítatlan kép, kép alatti fehér/sárga felirat fekete kontúrral, helyes időzítés és margók. A pontos 30 mp alapértelmezett technikai toleranciája egy kimeneti képkocka; kampánytolerancia ezt felülírhatja.
 
 Ellenőrizd a beszélőazonosságot, idézetet, szükséges kontextust, forrást és ismert felhasználási feltételeket. A hiányzó engedély vagy ismeretlen kampányszabály UNKNOWN, nem PASS. A technikai megfelelés különüljön el a publikálásra alkalmasságtól. Adj konkrét javítási listát; eredményt ne ígérj platform vagy jogtulajdonos nevében.
 
